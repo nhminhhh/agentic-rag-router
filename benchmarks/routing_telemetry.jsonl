@@ -15,3 +15,4 @@
 {"benchmark_id": "rag_bench_33305466", "date": "2026-12-09", "timestamp": "2026-12-09T13:12:03.585690+00:00", "qps_throughput": 8194.4, "latency_p50_ms": 0.143, "latency_p90_ms": 0.179, "grounding_pass_rate": 1.0}
 {"benchmark_id": "rag_bench_d2f41822", "date": "2026-12-10", "timestamp": "2026-12-10T13:00:17.210609+00:00", "qps_throughput": 8848.2, "latency_p50_ms": 0.136, "latency_p90_ms": 0.175, "grounding_pass_rate": 1.0}
 {"benchmark_id": "rag_bench_2b84ed50", "date": "2026-12-11", "timestamp": "2026-12-11T13:10:42.684817+00:00", "qps_throughput": 9026.5, "latency_p50_ms": 0.138, "latency_p90_ms": 0.167, "grounding_pass_rate": 1.0}
+{"benchmark_id": "rag_bench_ff7417f0", "date": "2026-12-12", "timestamp": "2026-12-12T13:58:13.315715+00:00", "qps_throughput": 8120.6, "latency_p50_ms": 0.145, "latency_p90_ms": 0.193, "grounding_pass_rate": 1.0}
