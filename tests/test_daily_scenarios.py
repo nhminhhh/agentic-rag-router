@@ -178,3 +178,13 @@ def test_daily_routing_scenario_2026_12_12_8a86d7():
     res = router.route_and_execute("Query regarding Node cluster 8a86d7")
     assert res.decision.confidence > 0.5
     assert len(res.retrieved_chunks) >= 1
+
+
+def test_daily_routing_scenario_2026_12_13_1e108d():
+    from rag_router.core.types import Chunk
+    from rag_router.engine import AdaptiveRAGRouter
+    router = AdaptiveRAGRouter()
+    router.index([Chunk(id="c_1e108d", content="Node cluster 1e108d active for 2026-12-13")])
+    res = router.route_and_execute("Query regarding Node cluster 1e108d")
+    assert res.decision.confidence > 0.5
+    assert len(res.retrieved_chunks) >= 1
